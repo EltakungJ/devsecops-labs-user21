@@ -40,10 +40,12 @@ pipeline {
         steps
         {
             dir('lab-iac')
-            script
+            {
+                script
                 {
                     sh 'terraform apply -input=false tf.plan'
-                } 
+                }
+            } 
         }
     }
 }}
