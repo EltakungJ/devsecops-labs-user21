@@ -41,10 +41,7 @@ pipeline {
         {
             dir('lab-iac')
             {
-                script
-                {
-                    sh "terraform apply -input=false tf.plan"
-                }
+                    sh 'terraform apply -input=false tf.plan'
             } 
         }
     }
