@@ -28,7 +28,7 @@ pipeline {
             {
                 script
                 {
-                    def destoryFlag = params.ACTION == 'destroy' ? '-destroy' : ''
+                    def destroyFlag = params.ACTION == 'destroy' ? '-destroy' : ''
                     sh "terraform plan -input=false ${destroyFlag} -out tf.plan"
                 }
             }
